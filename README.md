@@ -19,7 +19,7 @@ An AI chatbot bulit using Langchain and Stramlit that handles Programming ,Math 
 - Streamlit
 
 ## project Structure
-'''text
+```text
  multi-expert-ai-chatbot/
 │
 ├── app.py
@@ -32,27 +32,28 @@ An AI chatbot bulit using Langchain and Stramlit that handles Programming ,Math 
 ├── .env.example
 ├── .gitignore
 └── README.md
-'''
+```
 
 ## Installation
 # 1. Clone the repository
-'''text
+```text
 git clone https://github.com/Rubait-islam-jami/multi-expert-ai-chatbot
 cd multi-expert-ai-chatbot
-'''
+```
 # 2. Install dependencies
-'''text
+```text
 pip install -r requirements.txt
-'''
+```
 # 3. Set up API Key
-'''text
+```text
 GROQ_API_KEY =your_groq_api_key_here
-'''
+```
 # 4. Run The Application
-'''text
+```text
 pip install -r requirements.txt
-'''
+```
 ## OUTPUT
+![Chatbot-Output](screenshots/chatbot-output.png)
 
 The chatbot provides:
 
